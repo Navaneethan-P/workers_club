@@ -4,15 +4,6 @@
 
 ### *The anti-resume for student builders*
 
-<p>
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/License-See%20Repo-blue?style=flat-square" />
-  <img src="https://img.shields.io/github/stars/Navaneethan-P/workers_club?style=flat-square&color=yellow" />
-  <img src="https://img.shields.io/github/forks/Navaneethan-P/workers_club?style=flat-square" />
-  <img src="https://img.shields.io/github/issues/Navaneethan-P/workers_club?style=flat-square&color=red" />
-</p>
-
 > **Workers Club** is a student-talent discovery platform — a lightweight, practical alternative to LinkedIn focused entirely on **skills, projects, and team-based work**, not useless certificates or inflated bio lines.
 >
 > Built to bridge the gap between students and companies — especially IT and tech recruiters who want **real skill proof**, not vague resumes.
